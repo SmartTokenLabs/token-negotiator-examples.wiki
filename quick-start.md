@@ -14,6 +14,11 @@ This guide will provide two working versions of how Token Negotiation can be don
 * hotel-bogota-passive-negotiation-website (example website)
 * ticket-issuer-website (example website)
 
+example localhost token: 
+
+key: dcTokens 
+value: [{"token":"MIGWMA0MATYCBWE3ap3-AgEABEEEKJZVxMEXbkSZZBWnNUTX_5ieu8GUqf0bx_a0tBPF6QYskABaMJBYhDOXsmQt3csk_TfMZ2wdmfRkK7ePCOI2kgNCAOOZKRpcE6tLBuPbfE_SmwPk2wNjbj5vpa6kkD7eqQXvBOCa0WNo8dEHKvipeUGZZEWWjJKxooB44dEYdQO70Vgc","secret":"45845870684","id":"mah@mah.com","magic_link":"http://localhost:3002/?ticket=MIGWMA0MATYCBWE3ap3-AgEABEEEKJZVxMEXbkSZZBWnNUTX_5ieu8GUqf0bx_a0tBPF6QYskABaMJBYhDOXsmQt3csk_TfMZ2wdmfRkK7ePCOI2kgNCAOOZKRpcE6tLBuPbfE_SmwPk2wNjbj5vpa6kkD7eqQXvBOCa0WNo8dEHKvipeUGZZEWWjJKxooB44dEYdQO70Vgc&secret=45845870684&id=mah@mah.com"}]
+
 **token issuer websites:**
 
 * token-outlet-website 
