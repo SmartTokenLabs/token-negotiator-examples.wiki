@@ -30,7 +30,7 @@ The websites show how tokens can be consumed, where the token issuer websites ar
 **2. Next, within each of the website directories**
 
 run `npm i` to install all of their dependancies.
-run `npm run start` to start them up.
+run `npm run start` to start them up. Make sure to serve the outlet and overlay before the client - this to ensure the correct ports are given to the outlet (3002) and overlay (3003) (ports may change).
 
 **3. First, navigate to the ticket issuer example in a browser and select a token**
 
