@@ -23,20 +23,19 @@ value: [{"token":"MIGWMA0MATYCBWE3ap3-AgEABEEEKJZVxMEXbkSZZBWnNUTX_5ieu8GUqf0bx_
 **token issuer websites:**
 
 * token-outlet-website 
-* token-overlay-website 
 
-The websites show how tokens can be consumed, where the token issuer websites are required by the token issuer to provide communication of the tokens to connected clients. These steps enable token negotiation of tokens as a client side solution (no backend required).
+This website represents an example of an issuer website, this is the central body who owns and issues the tokens. This can be for any use case where ownership derived from a cryptographic proof is required to do something e.g. gain a discount, enter a vip lounge.
 
-**2. Next, within each of the website directories**
+**2. Next at the root of the examples
 
-run `npm i` to install all of their dependancies.
-run `npm run start` to start them up. Make sure to serve the outlet and overlay before the client - this to ensure the correct ports are given to the outlet (3002) and overlay (3003) (ports may change).
+run `npm i` to install dependancies.
+run `npm run start` to start the examples (across many localhost ports).
 
 **3. First, navigate to the ticket issuer example in a browser and select a token**
 
 This emulates 'magic link' and stores a token locally in your browser.
 
-**4. You should now see the selected token/ticket in view**
+**4. Refresh the page and you should now see the selected token/ticket in view**
 
 **5. Next, navigate to the hotel bogota examples and interact with the website to see how the token can be applied**
 
