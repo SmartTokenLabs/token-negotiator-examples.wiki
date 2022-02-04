@@ -6,7 +6,7 @@ The examples contain a package named the 'token-negotiator' which plays the vita
 
 Please reach out to us to learn more about this technology and how it can help you.
 
-Alphawallet <info@alphawallet.com>
+sayhi@smarttokenlabs.com
 
 
 
