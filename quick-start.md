@@ -28,7 +28,7 @@ This website represents an example of an issuer website, this is the central bod
 
 **2. Next at the root of the examples
 
-run `npm i` to install dependancies.
+run `npm run install` to install dependancies.
 run `npm run start` to start the examples (across many localhost ports).
 
 **3. First, navigate to the ticket issuer example in a browser and select a token**
