@@ -16,13 +16,11 @@ run `npm run start` to start the examples (across many localhost ports).
 
 3. First, navigate to the ticket issuer example (localhost:3005) in a browser and select a token**
 
-This emulates 'magic link' and stores a token locally in your browser.
+4. Refresh the page and you should now see the selected token/ticket in view
 
-**4. Refresh the page and you should now see the selected token/ticket in view**
+5. Next, navigate to the hotel bogota examples (localhost:3000 & localhost:3001) and interact with the website to see how the token can be applied
 
-**5. Next, navigate to the hotel bogota examples (localhost:3000 & localhost:3001) and interact with the website to see how the token can be applied**
-
-## Usage
+## Token Negotiator Library
 
 [NPM Package](https://www.npmjs.com/package/@alphawallet/token-negotiator)
 
