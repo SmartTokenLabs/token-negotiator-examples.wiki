@@ -20,16 +20,6 @@ run `npm run start` to start the examples (across many localhost ports).
 
 5. Next, navigate to the hotel bogota examples (localhost:3000 & localhost:3001) and interact with the website to see how the token can be applied
 
-## Token Negotiator Library
-
-[NPM Package](https://www.npmjs.com/package/@alphawallet/token-negotiator)
-
-## Support
-
-sayhi@smarttokenlabs.com
-
-We look forward to hearing your feedback.
-
 
 
 
