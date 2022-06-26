@@ -1,1 +1,0 @@
-This page is for the development team working on the examples, providing steps for deployment of the GH pages examples.
