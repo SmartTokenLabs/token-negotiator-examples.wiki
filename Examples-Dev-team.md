@@ -27,6 +27,11 @@ Steps for manual trigger:
 - Test, then merge back to Main
 - Deploy to GH-Pages
 
+To deploy the Brand Connector example:
+
+- Apply changes into staging, ensuring all is working
+- Merge changes into main (auto triggering a deployment)
+
 
 
 
